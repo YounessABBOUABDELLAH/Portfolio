@@ -4,22 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Portfolio de Youness Abouabdellah</title>
-<meta name="claude:search" content="Portfolio personnel d'un ingénieur QA et tests automatisés, avec présentation, compétences, expériences, formations, certifications et contact. Page d'une seule colonne, bandeau bleu ciel avec illustration du cycle de test, accents orange, bascule français/anglais. Site vitrine de type CV en ligne.">
+<meta name="claude:search" content="Portfolio personnel d'un ingénieur QA et tests automatisés, avec présentation, compétences, expériences, formations, certifications et contact. Page claire avec grand titre au nom en dégradé vert-bleu, photo arrondie, accents verts, mode sombre, bascule français/anglais. Site vitrine de type CV en ligne.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap">
 <style>
-:root{color-scheme:light dark;--sky:#4fb3e8;--or:#ff7a1a;--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8f1f8);--mut:light-dark(#4a5d75,#9fb4c8);--card:light-dark(#f1f8fd,#12233a);--line:light-dark(#d5e7f3,#21385a);--band:light-dark(#4fb3e8,#123a5c);--bandink:light-dark(#10223a,#e8f1f8)}
+:root{color-scheme:light dark;--or:light-dark(#0f7f6a,#3cc4a3);--bg:light-dark(#f5f7fb,#0c1322);--ink:light-dark(#141c33,#e9eef8);--mut:light-dark(#566079,#9eabc4);--card:light-dark(#ffffff,#141e33);--line:light-dark(#e2e8f1,#24304a);--band:light-dark(#eaf0f8,#101a2d);--bandink:var(--ink);--grad:linear-gradient(90deg,#14866f 0%,#5aa6c2 45%,#a9bff7 100%)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Manrope,system-ui,sans-serif;overflow-x:clip}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
-h1,h2,h3{font-family:Outfit,system-ui,sans-serif;line-height:1.08;margin:0}
+h1,h2,h3{font-family:Manrope,system-ui,sans-serif;font-weight:800;line-height:1.08;margin:0;letter-spacing:-.02em}
 h2{font-size:clamp(30px,4vw,44px);margin-bottom:28px}
 a{color:inherit}
 .w{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,40px)}
 section{padding-block:clamp(56px,8vw,96px)}
-.tag{display:inline-block;font-size:13.5px;font-weight:500;padding:5px 11px;border-radius:99px;background:var(--card);border:1px solid var(--line);margin:0 6px 6px 0}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:12px;font-weight:600;text-decoration:none;border:2px solid var(--bandink);cursor:pointer;font:inherit;font-weight:600}
+.tag{display:inline-block;font-size:13.5px;font-weight:600;padding:5px 12px;border-radius:99px;background:var(--card);border:1px solid var(--line);margin:0 6px 6px 0}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:54px;padding:0 28px;border-radius:99px;text-decoration:none;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font:700 16px Manrope,sans-serif;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
 :focus-visible{outline:3px solid var(--or);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -27,33 +28,36 @@ section{padding-block:clamp(56px,8vw,96px)}
 <body>
 
 <style>
-nav{position:sticky;top:0;z-index:9;background:var(--band);color:var(--bandink)}
-nav .w{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
-nav .logo{font:700 20px Outfit,sans-serif;text-decoration:none;margin-right:auto}
-nav .links{display:flex;gap:18px;flex-wrap:wrap;font-weight:500;font-size:15px}
-nav .links a{text-decoration:none}nav .links a:hover{text-decoration:underline}
-#theme{width:44px;height:44px;border-radius:12px;border:0;background:light-dark(#fff,#1b3556);display:grid;place-items:center;cursor:pointer;box-shadow:0 1px 4px rgb(0 0 0/.15)}
+nav{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;gap:20px;min-height:68px;flex-wrap:wrap}
+nav .logo{font:800 20px Manrope,sans-serif;text-decoration:none;margin-right:auto}
+nav .logo i{font-style:normal;color:var(--or)}
+nav .links{display:flex;gap:22px;flex-wrap:wrap;font-weight:600;font-size:15px;color:var(--mut)}
+nav .links a{text-decoration:none}nav .links a:hover{color:var(--ink)}
+#theme{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;cursor:pointer}
 #theme svg{width:22px;height:22px}
-#lang{min-height:44px;min-width:56px;border-radius:10px;border:2px solid var(--bandink);background:transparent;color:inherit;font:600 14px Inter,sans-serif;cursor:pointer}
+#lang{min-height:44px;min-width:56px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:inherit;font:700 14px Manrope,sans-serif;cursor:pointer}
 @media(max-width:760px){nav .links{display:none}}
-.hero{background:var(--band);color:var(--bandink);padding-block:clamp(40px,6vw,72px) clamp(56px,8vw,96px)}
-.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
-.hero h1{font-size:clamp(40px,6vw,64px)}
-.hero .role{font:600 clamp(20px,2.4vw,26px) Outfit,sans-serif;margin:14px 0 18px}
-.hero p{max-width:60ch;margin:0 0 24px}
-.avail{display:inline-flex;gap:10px;align-items:center;background:var(--or);color:#10223a;font-weight:600;padding:8px 14px;border-radius:10px;margin-bottom:22px;font-size:15px}
-.cta{display:flex;gap:12px;flex-wrap:wrap}
-.btn.solid{background:var(--bandink);color:var(--band)}
-.pcard{margin:0;justify-self:center;width:min(100%,360px);background:light-dark(#fff,#0b1726);color:var(--ink);border-radius:28px;padding:16px 16px 22px;box-shadow:0 24px 60px rgb(16 34 58/.28)}
-.pcard img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:20px;background:#f1f3f5}
-.pcard figcaption{padding:18px 6px 0}
-.pcard b{display:block;font:700 26px Outfit,sans-serif}
-.pcard span{color:var(--mut);font-size:15.5px}
+.hero{background:radial-gradient(60% 80% at 85% 30%,light-dark(#e4eaf8,#16223b),transparent 70%),var(--bg);padding-block:clamp(48px,8vw,110px)}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center}
+.eyebrow{display:flex;align-items:center;gap:12px;font:500 14px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--or);margin-bottom:22px}
+.eyebrow::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--or);box-shadow:0 0 0 6px color-mix(in srgb,var(--or) 15%,transparent)}
+.hero h1{font-size:clamp(44px,7.2vw,96px);line-height:.98;letter-spacing:-.045em;margin-bottom:28px}
+.hero h1 span{display:block;overflow-wrap:anywhere}
+.hero h1 .g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-size:.78em;padding-bottom:.08em}
+.hero p{max-width:58ch;margin:0 0 34px;font-size:clamp(17px,1.6vw,20px);color:var(--mut);line-height:1.75}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.btn.solid{background:var(--or);color:light-dark(#fff,#0c1322);border-color:transparent;box-shadow:0 10px 24px color-mix(in srgb,var(--or) 30%,transparent)}
+.pcard{margin:0;justify-self:center;width:min(100%,300px)}
+.pcard img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 15%;border-radius:30px;background:#f1f3f5;box-shadow:0 30px 70px light-dark(rgb(40 60 110/.22),rgb(0 0 0/.5))}
+.pcard figcaption{padding:26px 2px 0}
+.pcard b{display:block;font:800 26px Manrope,sans-serif;letter-spacing:-.02em}
+.pcard span{color:var(--mut);font-size:16px}
 .flow{width:100%;height:auto;display:block;margin-top:14px}
-@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr)}.pcard{justify-self:start}}
 </style>
 <nav><div class="w">
-  <a class="logo" href="#top">Y. Abouabdellah</a>
+  <a class="logo" href="#top">Youness<i>.</i></a>
   <div class="links">
     <a href="#a-propos" data-k="n1">À propos</a><a href="#competences" data-k="n2">Compétences</a><a href="#parcours" data-k="n3">Expériences</a><a href="#formation" data-k="n4">Formation</a><a href="#contact" data-k="n5">Contact</a>
   </div>
@@ -63,13 +67,13 @@ nav .links a{text-decoration:none}nav .links a:hover{text-decoration:underline}
 
 <header class="hero" id="top"><div class="w">
   <div>
-    <h1>Youness Abouabdellah</h1>
-    <div class="role" data-k="role">Ingénieur QA / Tests automatisés · ISTQB® CTFL 4.0</div>
+    <div class="eyebrow">QA Engineer · Test Automation</div>
+    <h1><span>Youness</span><span class="g">ABOUABDELLAH.</span></h1>
     <p data-k="pitch">Ingénieur QA en Master 2 Technologies de l'Internet à Pau, avec plus de deux ans d'expérience en validation fonctionnelle et automatisation des tests : web, API, performance et CI/CD.</p>
     <div class="cta">
-      <a class="btn solid" href="#contact" data-k="c1">Me contacter</a>
-      <a class="btn" href="#parcours" data-k="c2">Voir mon parcours</a>
-      <a class="btn" href="CV-Youness-Abouabdellah.pdf" download data-k="c3">Télécharger mon CV</a>
+      <a class="btn solid" href="#contact" data-k="c1">Me contacter ↗</a>
+      <a class="btn" href="#parcours" data-k="c2">Voir mon parcours ↓</a>
+      <a class="btn" href="CV-Youness-Abouabdellah.pdf" download data-k="c3">Télécharger mon CV ↓</a>
     </div>
   </div>
   <figure class="pcard">
@@ -82,7 +86,7 @@ nav .links a{text-decoration:none}nav .links a:hover{text-decoration:underline}
 .about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
 .facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-content:start}
 .fact{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
-.fact b{display:block;font:700 34px Outfit,sans-serif;color:var(--or);line-height:1.1}
+.fact b{display:block;font:800 34px Manrope,sans-serif;color:var(--or);line-height:1.1}
 .fact span{font-size:14.5px;color:var(--mut)}
 .qual{margin-top:20px}
 @media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
@@ -97,19 +101,19 @@ nav .links a{text-decoration:none}nav .links a:hover{text-decoration:underline}
   <div>
   <div class="facts" id="facts"></div>
   <svg class="flow" viewBox="0 0 520 420" role="img" aria-label="Illustration du cycle de test : besoin, conception, exécution, automatisation, reporting">
-    <rect x="10" y="10" width="500" height="400" rx="22" fill="#10223a"/>
-    <rect x="10" y="10" width="500" height="44" rx="22" fill="#1b3556"/><rect x="10" y="32" width="500" height="22" fill="#1b3556"/>
-    <circle cx="40" cy="32" r="7" fill="#ff7a1a"/><circle cx="62" cy="32" r="7" fill="#4fb3e8"/><circle cx="84" cy="32" r="7" fill="#e8f1f8"/>
+    <rect x="10" y="10" width="500" height="400" rx="22" fill="#141c33"/>
+    <rect x="10" y="10" width="500" height="44" rx="22" fill="#1f2a47"/><rect x="10" y="32" width="500" height="22" fill="#1f2a47"/>
+    <circle cx="40" cy="32" r="7" fill="#2bb39a"/><circle cx="62" cy="32" r="7" fill="#8fb0f2"/><circle cx="84" cy="32" r="7" fill="#e8f1f8"/>
     <text x="110" y="37" fill="#9fb4c8" font-family="Inter,sans-serif" font-size="14">pipeline-qa.yml</text>
     <g font-family="Inter,sans-serif" font-size="16" fill="#e8f1f8">
-      <line x1="58" y1="96" x2="58" y2="356" stroke="#4fb3e8" stroke-width="3" stroke-dasharray="6 6"/>
-      <g><circle cx="58" cy="96" r="15" fill="#4fb3e8"/><path d="M51 96l5 5 9-10" stroke="#10223a" stroke-width="3" fill="none"/><text x="88" y="92" font-weight="600" data-k="s1">Analyse du besoin</text><text x="88" y="112" fill="#9fb4c8" font-size="13.5">Kick-off · périmètre · stratégie</text></g>
-      <g><circle cx="58" cy="161" r="15" fill="#4fb3e8"/><path d="M51 161l5 5 9-10" stroke="#10223a" stroke-width="3" fill="none"/><text x="88" y="157" font-weight="600" data-k="s2">Conception des tests</text><text x="88" y="177" fill="#9fb4c8" font-size="13.5">Cas de test · Gherkin / BDD</text></g>
-      <g><circle cx="58" cy="226" r="15" fill="#4fb3e8"/><path d="M51 226l5 5 9-10" stroke="#10223a" stroke-width="3" fill="none"/><text x="88" y="222" font-weight="600" data-k="s3">Exécution &amp; API</text><text x="88" y="242" fill="#9fb4c8" font-size="13.5">Postman · SoapUI · JMeter</text></g>
-      <g><circle cx="58" cy="291" r="15" fill="#ff7a1a"/><path d="M51 291l5 5 9-10" stroke="#10223a" stroke-width="3" fill="none"/><text x="88" y="287" font-weight="600" data-k="s4">Automatisation E2E</text><text x="88" y="307" fill="#9fb4c8" font-size="13.5">Cypress · Selenium · CI/CD</text></g>
-      <g><circle cx="58" cy="356" r="15" fill="#4fb3e8"/><path d="M51 356l5 5 9-10" stroke="#10223a" stroke-width="3" fill="none"/><text x="88" y="352" font-weight="600" data-k="s5">Suivi &amp; reporting</text><text x="88" y="372" fill="#9fb4c8" font-size="13.5">Jira · Xray · Grafana</text></g>
+      <line x1="58" y1="96" x2="58" y2="356" stroke="#8fb0f2" stroke-width="3" stroke-dasharray="6 6"/>
+      <g><circle cx="58" cy="96" r="15" fill="#8fb0f2"/><path d="M51 96l5 5 9-10" stroke="#141c33" stroke-width="3" fill="none"/><text x="88" y="92" font-weight="600" data-k="s1">Analyse du besoin</text><text x="88" y="112" fill="#9fb4c8" font-size="13.5">Kick-off · périmètre · stratégie</text></g>
+      <g><circle cx="58" cy="161" r="15" fill="#8fb0f2"/><path d="M51 161l5 5 9-10" stroke="#141c33" stroke-width="3" fill="none"/><text x="88" y="157" font-weight="600" data-k="s2">Conception des tests</text><text x="88" y="177" fill="#9fb4c8" font-size="13.5">Cas de test · Gherkin / BDD</text></g>
+      <g><circle cx="58" cy="226" r="15" fill="#8fb0f2"/><path d="M51 226l5 5 9-10" stroke="#141c33" stroke-width="3" fill="none"/><text x="88" y="222" font-weight="600" data-k="s3">Exécution &amp; API</text><text x="88" y="242" fill="#9fb4c8" font-size="13.5">Postman · SoapUI · JMeter</text></g>
+      <g><circle cx="58" cy="291" r="15" fill="#2bb39a"/><path d="M51 291l5 5 9-10" stroke="#141c33" stroke-width="3" fill="none"/><text x="88" y="287" font-weight="600" data-k="s4">Automatisation E2E</text><text x="88" y="307" fill="#9fb4c8" font-size="13.5">Cypress · Selenium · CI/CD</text></g>
+      <g><circle cx="58" cy="356" r="15" fill="#8fb0f2"/><path d="M51 356l5 5 9-10" stroke="#141c33" stroke-width="3" fill="none"/><text x="88" y="352" font-weight="600" data-k="s5">Suivi &amp; reporting</text><text x="88" y="372" fill="#9fb4c8" font-size="13.5">Jira · Xray · Grafana</text></g>
     </g>
-    <g transform="translate(360 250)"><rect width="128" height="128" rx="18" fill="#4fb3e8"/><text x="64" y="58" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="700" font-size="30" fill="#10223a">ISTQB</text><text x="64" y="88" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="16" fill="#10223a">CTFL 4.0</text></g>
+    <g transform="translate(360 250)"><rect width="128" height="128" rx="18" fill="#8fb0f2"/><text x="64" y="58" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="30" fill="#141c33">ISTQB</text><text x="64" y="88" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="16" fill="#141c33">CTFL 4.0</text></g>
   </svg>
   </div>
 </div></section>
@@ -146,11 +150,11 @@ nav .links a{text-decoration:none}nav .links a:hover{text-decoration:underline}
 .two{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
 .tl{list-style:none;margin:0;padding:0}
 .tl li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px;padding:14px 0;border-top:2px solid color-mix(in srgb,var(--bandink) 25%,transparent)}
-.tl .y{font:700 22px Outfit,sans-serif}
+.tl .y{font:700 22px Manrope,sans-serif}
 .tl b{display:block}
 .tl span{font-size:15px;opacity:.85}
-.cert{background:var(--bg);color:var(--ink);border-radius:18px;padding:22px;margin-bottom:14px}
-.cert b{font:600 19px Outfit,sans-serif;display:block}
+.cert{background:var(--card);color:var(--ink);border-radius:18px;padding:22px;margin-bottom:14px}
+.cert b{font:600 19px Manrope,sans-serif;display:block}
 .cert span{color:var(--mut);font-size:15px}
 .cert.main{border-left:6px solid var(--or)}
 button.cert{display:block;width:100%;text-align:left;font:inherit;border:0;cursor:pointer;transition:transform .15s}
@@ -159,7 +163,7 @@ button.cert:hover{transform:translateY(-2px)}
 #modal{border:0;padding:0;background:transparent;max-width:min(92vw,620px);width:100%}
 #modal::backdrop{background:rgb(8 18 32/.8)}
 #modal img{display:block;width:100%;height:auto;max-height:84vh;object-fit:contain;border-radius:14px;background:#fff}
-#close{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:#10223a;color:#fff;font-size:24px;cursor:pointer}
+#close{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:#141c33;color:#fff;font-size:24px;cursor:pointer}
 .langs{margin-top:24px}
 .langs h3{font-size:22px;margin-bottom:10px}
 #langs>div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:2px solid color-mix(in srgb,var(--bandink) 25%,transparent)}
@@ -206,7 +210,7 @@ const T={
 fr:{n1:"À propos",n2:"Compétences",n3:"Expériences",n4:"Formation",n5:"Contact",
 role:"Ingénieur QA / Tests automatisés · ISTQB® CTFL 4.0",
 pc:"Ingénieur QA / Tests automatisés · ISTQB®",pitch:"Ingénieur QA en Master 2 Technologies de l'Internet à Pau, avec plus de deux ans d'expérience en validation fonctionnelle et automatisation des tests : web, API, performance et CI/CD.",
-c1:"Me contacter",c3:"Télécharger mon CV",c2:"Voir mon parcours",
+c1:"Me contacter ↗",c3:"Télécharger mon CV ↓",c2:"Voir mon parcours ↓",
 s1:"Analyse du besoin",s2:"Conception des tests",s3:"Exécution & API",s4:"Automatisation E2E",s5:"Suivi & reporting",
 h1:"À propos",h2:"Compétences techniques",h3:"Expériences professionnelles",h4:"Formation",h5:"Certifications",h6:"Langues",h7:"Contact",
 a1:"Actuellement en Master 2 Technologies de l'Internet à l'Université de Pau et des Pays de l'Adour, je dispose d'une expérience confirmée en validation fonctionnelle et en automatisation des tests, acquise chez Hightech Payment Systems et Allianz.",
@@ -217,6 +221,7 @@ foot:"© 2026 Youness Abouabdellah · Ingénieur QA / Tests automatisés",
 facts:[["2+","ans d'expérience en QA et tests"],["3","entreprises : HPS, Allianz, ONCF"],["CTFL","certifié ISTQB® v4.0"],["M2","Technologies de l'Internet, UPPA"]],
 qual:["Organisation et gestion des priorités","Autonomie et responsabilité","Esprit d'analyse et sens du détail","Esprit d'équipe et adaptabilité"],
 sk:[["Tests & assurance qualité",["Conception et exécution de tests fonctionnels et automatisés","Tests API REST et tests de performance","Gestion des anomalies et reporting","Tests BDD avec Gherkin"],["Selenium WebDriver","Cypress","Postman","SoapUI","JMeter","Grafana","Jira","Xray"]],
+["Sécurité applicative",["Intégration de tests de sécurité dans les pipelines CI/CD (DevSecOps)","Analyse statique du code et détection de vulnérabilités","Scan de sécurité des applications web","Contrôle des failles dans les dépendances","Centralisation et suivi des vulnérabilités"],["SonarQube","OWASP ZAP","Dependency Check","DefectDojo"]],
 ["Intelligence artificielle",["LLM, prompt engineering, RAG, embeddings","Évaluation et validation des réponses générées par les LLM","Intégration d'API LLM dans des applications"],["LLM","RAG","Prompt engineering"]],
 ["DevOps & CI/CD",["Pipelines CI/CD","Conteneurs et orchestration","Gestion de version","Scripting Shell / Bash"],["GitLab CI","Jenkins","Docker","Kubernetes","Ansible","Git"]],
 ["Bases de données",["Conception et gestion de bases relationnelles","Notions en bases NoSQL"],["SQL","MySQL","Oracle"]],
@@ -230,7 +235,7 @@ langs:[["Français","Courant"],["Anglais","Technique"],["Arabe","Langue maternel
 en:{n1:"About",n2:"Skills",n3:"Experience",n4:"Education",n5:"Contact",
 role:"QA / Test Automation Engineer · ISTQB® CTFL 4.0",
 pc:"QA / Test Automation Engineer · ISTQB®",pitch:"QA engineer and Master's student (M2 Internet Technologies) in Pau, with over two years of experience in functional validation and test automation: web, API, performance and CI/CD.",
-c1:"Contact me",c3:"Download my CV",c2:"See my background",
+c1:"Contact me ↗",c3:"Download my CV ↓",c2:"See my background ↓",
 s1:"Requirements analysis",s2:"Test design",s3:"Execution & API",s4:"E2E automation",s5:"Tracking & reporting",
 h1:"About",h2:"Technical skills",h3:"Professional experience",h4:"Education",h5:"Certifications",h6:"Languages",h7:"Contact",
 a1:"Currently in the second year of a Master's in Internet Technologies at the University of Pau and the Adour Region, I have solid experience in functional validation and test automation, gained at Hightech Payment Systems and Allianz.",
@@ -241,6 +246,7 @@ foot:"© 2026 Youness Abouabdellah · QA / Test Automation Engineer",
 facts:[["2+","years of QA and testing experience"],["3","companies: HPS, Allianz, ONCF"],["CTFL","ISTQB® v4.0 certified"],["M2","Internet Technologies, UPPA"]],
 qual:["Organisation and prioritisation","Autonomy and ownership","Analytical mind, attention to detail","Team spirit and adaptability"],
 sk:[["Testing & quality assurance",["Design and execution of functional and automated tests","REST API and performance testing","Defect management and reporting","BDD testing with Gherkin"],["Selenium WebDriver","Cypress","Postman","SoapUI","JMeter","Grafana","Jira","Xray"]],
+["Application security",["Security testing built into CI/CD pipelines (DevSecOps)","Static code analysis and vulnerability detection","Web application security scanning","Checking dependencies for known vulnerabilities","Centralised vulnerability tracking","Testing in regulated sectors (payments, insurance)"],["SonarQube","OWASP ZAP","Dependency Check","DefectDojo"]],
 ["Artificial intelligence",["LLMs, prompt engineering, RAG, embeddings","Evaluating and validating LLM-generated answers","Integrating LLM APIs into applications"],["LLM","RAG","Prompt engineering"]],
 ["DevOps & CI/CD",["CI/CD pipelines","Containers and orchestration","Version control","Shell / Bash scripting"],["GitLab CI","Jenkins","Docker","Kubernetes","Ansible","Git"]],
 ["Databases",["Relational database design and management","Basic NoSQL knowledge"],["SQL","MySQL","Oracle"]],
